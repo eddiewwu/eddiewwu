@@ -32,6 +32,6 @@ export const personJsonLd = {
   name: "Ed Wu",
   url: SITE_URL,
   jobTitle: "Software Engineer",
-  worksFor: { "@type": "Organization", name: "State Farm" },
+  worksFor: { "@type": "Organization", name: "Microsoft" },
   sameAs: ["https://github.com/eddiewwu", "https://linkedin.com/in/eddiewwu"],
 };
