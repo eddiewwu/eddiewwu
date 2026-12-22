@@ -18,7 +18,7 @@ export function HeroSection() {
         </h1>
         <p className="mt-6 text-lg text-muted-foreground max-w-xl">
           I build modern web applications with clean, efficient code — currently
-          engineering cloud infrastructure and developer tooling at State Farm.
+          a Software Engineer II at Microsoft.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-4">

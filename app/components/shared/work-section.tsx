@@ -25,14 +25,16 @@ export function WorkSection() {
               </div>
               <p className="text-sm text-muted-foreground tabular-nums">{job.duration}</p>
             </div>
-            <ul className="mt-4 space-y-2">
-              {job.responsibilities.map((item, i) => (
-                <li key={i} className="text-muted-foreground flex items-start gap-2">
-                  <span className="text-primary mt-1.5 text-[8px]">●</span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+            {job.responsibilities.length > 0 && (
+              <ul className="mt-4 space-y-2">
+                {job.responsibilities.map((item, i) => (
+                  <li key={i} className="text-muted-foreground flex items-start gap-2">
+                    <span className="text-primary mt-1.5 text-[8px]">●</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </div>
